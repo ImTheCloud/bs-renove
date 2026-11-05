@@ -136,7 +136,7 @@ ${place(droiteX, baseLogo + mNom.bas * corpsNom + 0.8, `width:7mm;height:.45mm;b
 ${place(gauche, qrHaut, `width:${mm(tailleQr)};height:${mm(tailleQr)};border-radius:1.2mm;overflow:hidden`, qrSvg)}
 ${place(gauche - mLien.gauche * corps, baseLien - mLien.base * corps, texte(corps, 600), lien)}
 ${place(droiteX, infosHaut, `width:${mm(droite - droiteX)};height:${mm(infosBas - infosHaut)};display:flex;flex-direction:column;justify-content:space-between`,
-  `${info('Tel.', telephone)}${filet}${info('Email', email)}${filet}${info('Siège · Zetel', 'Welle (Denderleeuw)<br>Belgique · België')}`)}`);
+  `${info('Tel.', telephone)}${filet}${info('Email', email)}${filet}${info('Siège · Zetel', 'Welle, Belgique')}`)}`);
 
 fs.rmSync(sortie, { recursive: true, force: true });
 fs.mkdirSync(sortie, { recursive: true });
