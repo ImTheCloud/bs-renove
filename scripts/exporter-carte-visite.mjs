@@ -20,7 +20,7 @@ const telephone = champ('telephoneAffiche'), email = champ('email'), nom = champ
 const site = new URL(fs.readFileSync('astro.config.mjs', 'utf8').match(/const SITE = '([^']+)'/)[1]);
 
 const NUIT = '#0F1626', BLEU = '#7CBCFF', JAUNE = '#FFD447';
-const slogan = 'Entreprise générale · Algemene aannemer';
+const slogan = 'Entreprise générale';
 
 // Icône du logo sur fond sombre : bleu clair et blanc, comme le mode nuit du site.
 const icone = fs.readFileSync('design/logo/bs-renove-icone.svg', 'utf8').replace(/^<svg[^>]*>\n?/, '').replace(/<\/svg>\s*$/, '')
@@ -136,7 +136,7 @@ ${place(droiteX, baseLogo + mNom.bas * corpsNom + 0.8, `width:7mm;height:.45mm;b
 ${place(gauche, qrHaut, `width:${mm(tailleQr)};height:${mm(tailleQr)};border-radius:1.2mm;overflow:hidden`, qrSvg)}
 ${place(gauche - mLien.gauche * corps, baseLien - mLien.base * corps, texte(corps, 600), lien)}
 ${place(droiteX, infosHaut, `width:${mm(droite - droiteX)};height:${mm(infosBas - infosHaut)};display:flex;flex-direction:column;justify-content:space-between`,
-  `${info('Tel.', telephone)}${filet}${info('Email', email)}${filet}${info('Siège · Zetel', 'Welle, Belgique')}`)}`);
+  `${info('Tél.', telephone)}${filet}${info('Email', email)}${filet}${info('Siège', 'Welle<br>Belgique')}`)}`);
 
 fs.rmSync(sortie, { recursive: true, force: true });
 fs.mkdirSync(sortie, { recursive: true });
