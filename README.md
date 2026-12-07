@@ -116,7 +116,7 @@ Une direction **« Atelier »** : le papier d'un carnet de chantier, le bleu nui
 <div align="center">
 
 Site conçu et développé par **Claudiu Popadiuc**
-[claudiu.dev@outlook.com](mailto:claudiu.dev@outlook.com?subject=Un%20site%20comme%20celui%20de%20BS%20Renove)
+[claudiudev.be](https://claudiudev.be), [info@claudiudev.be](mailto:info@claudiudev.be?subject=Un%20site%20comme%20celui%20de%20BS%20Renove)
 
 *Un site comme celui-ci pour votre entreprise ? Écrivez-moi.*
 
