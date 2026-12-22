@@ -1,0 +1,39 @@
+# Photos du dossier « Uccle » (reçues le 21 décembre 2026), originaux WhatsApp 2026-12-20 at :
+# 1 : 02.39.28 → 02.37.19 (1) ; 2 : 02.39.16 → 02.37.20 (1) ; 3 : 02.38.49 → 02.37.20 ;
+# 4 : 02.39.09 (1) → 02.37.22 ; 5 : 02.38.59 → 02.37.23 (1).
+# Recadrées pour que l'avant et l'après se superposent. Rien à masquer (vérifié à l'œil).
+commune:
+  fr: Uccle
+  nl: Ukkel
+ordre: 4
+avantApres:
+  - avant: ../../assets/projets/toiture-uccle/avant-1.jpg
+    apres: ../../assets/projets/toiture-uccle/apres-1.jpg
+    legende:
+      fr: Toiture refaite, de la dépose des anciennes tuiles aux tuiles neuves
+      nl: Vernieuwd dak, van het verwijderen van de oude pannen tot nieuwe pannen
+    categorie: toiture
+  - avant: ../../assets/projets/toiture-uccle/avant-2.jpg
+    apres: ../../assets/projets/toiture-uccle/apres-2.jpg
+    legende:
+      fr: Versants du toit, de l'ancien lattage aux tuiles neuves
+      nl: Dakvlakken, van oude panlatten tot nieuwe pannen
+    categorie: toiture
+  - avant: ../../assets/projets/toiture-uccle/avant-3.jpg
+    apres: ../../assets/projets/toiture-uccle/apres-3.jpg
+    legende:
+      fr: Angle du toit, de l'isolation aux tuiles et à la gouttière
+      nl: Hoek van het dak, van isolatie tot pannen en dakgoot
+    categorie: toiture
+  - avant: ../../assets/projets/toiture-uccle/avant-4.jpg
+    apres: ../../assets/projets/toiture-uccle/apres-4.jpg
+    legende:
+      fr: Toit vu d'en haut, de l'isolation aux tuiles posées
+      nl: Dak van bovenaf gezien, van isolatie tot gelegde pannen
+    categorie: toiture
+  - avant: ../../assets/projets/toiture-uccle/avant-5.jpg
+    apres: ../../assets/projets/toiture-uccle/apres-5.jpg
+    legende:
+      fr: Petit toit contre le pignon, de l'isolation aux tuiles posées
+      nl: Klein dak tegen de puntgevel, van isolatie tot gelegde pannen
+    categorie: toiture
