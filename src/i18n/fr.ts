@@ -51,8 +51,6 @@ export const fr = {
     entreprise: 'L’entreprise',
     credit: 'Site conçu par',
     creditQuestion: 'Un site comme celui-ci ?',
-    creditOu: 'ou',
-    creditSujet: 'Un site comme celui de BS Renove',
   },
 
   accessibilite: {

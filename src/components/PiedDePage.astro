@@ -24,7 +24,7 @@ const annee = 2026;
 const rubalise = [textes.actions.gratuit, 'BS Renove', textes.entete.tagline, pied.zone];
 
 /** Le concepteur du site (crédit en bas de page). */
-const CONCEPTEUR = { nom: 'Claudiu Popadiuc', email: 'info@claudiudev.be', site: 'https://claudiudev.be', adresse: 'www.claudiudev.be' };
+const CONCEPTEUR = { nom: 'Claudiu Popadiuc', site: 'https://claudiudev.be', adresse: 'www.claudiudev.be' };
 ---
 
 <footer class="pied">
@@ -93,13 +93,17 @@ const CONCEPTEUR = { nom: 'Claudiu Popadiuc', email: 'info@claudiudev.be', site:
       <a href={chemin('mentionsLegales', langue)}>{pied.mentionsLegales}</a>
       <a href={chemin('viePrivee', langue)}>{pied.viePrivee}</a>
     </nav>
-    <!-- Le concepteur du site : discret, mais là pour un visiteur curieux. -->
-    <p class="pied__credit">
-      {pied.credit} <a href={CONCEPTEUR.site}>{CONCEPTEUR.nom}</a>.{' '}
-      <span class="pied__credit-question">
-        {pied.creditQuestion} <a href={CONCEPTEUR.site}>{CONCEPTEUR.adresse} ↗</a> {pied.creditOu} <a href={`mailto:${CONCEPTEUR.email}?subject=${encodeURIComponent(pied.creditSujet)}`}>{CONCEPTEUR.email}</a>
-      </span>
-    </p>
+    <!-- Le concepteur du site : son logo, son nom et un bouton vers son site. -->
+    <div class="pied__credit">
+      <p class="pied__auteur">
+        <svg viewBox="5 9 32.56 30" fill="currentColor" aria-hidden="true"><path d="M25.619 37.908 A15 15 0 1 1 25.619 10.092 A2.4 2.4 0 0 1 23.821 14.543 A10.2 10.2 0 1 0 23.821 33.457 A2.4 2.4 0 0 1 25.619 37.908 Z" /><path d="M20.54 30.6 A3.7 3.7 0 0 1 19.411 23.376 A1.184 1.184 0 0 0 20.223 22.407 A5.92 5.92 0 0 1 31.584 20.994 A1.184 1.184 0 0 0 32.775 21.733 A4.44 4.44 0 1 1 33.12 30.6 Z" /></svg>
+        <span>{pied.credit} <strong>{CONCEPTEUR.nom}</strong><br />{pied.creditQuestion}</span>
+      </p>
+      <a href={CONCEPTEUR.site} class="pied__bouton">
+        {CONCEPTEUR.adresse}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" /></svg>
+      </a>
+    </div>
   </div>
 </footer>
 
@@ -268,27 +272,61 @@ const CONCEPTEUR = { nom: 'Claudiu Popadiuc', email: 'info@claudiudev.be', site:
   }
 
   .pied__credit {
-    margin: 0;
-    line-height: 1.6;
-  }
-
-  .pied__credit a {
+    flex: 0 0 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+    font-size: 16px;
+    line-height: 1.4;
     color: var(--color-muted);
-    text-decoration: underline;
-    text-decoration-color: var(--color-border);
-    text-underline-offset: 3px;
-    transition: color var(--speed) var(--ease), text-decoration-color var(--speed) var(--ease);
   }
 
-  .pied__credit a:hover {
+  .pied__auteur {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+  }
+
+  .pied__auteur svg {
+    flex: none;
+    height: 40px;
     color: var(--color-ink);
-    text-decoration-color: var(--color-signal);
   }
 
-  @media (min-width: 900px) {
-    .pied__credit {
-      margin-left: auto;
-    }
+  .pied__auteur strong {
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+
+  .pied__bouton {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 48px;
+    padding-inline: 22px;
+    border-radius: 99px;
+    background: var(--color-ink);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color var(--speed) var(--ease);
+  }
+
+  .pied__bouton:hover {
+    background: #1f3056;
+    color: #fff;
+  }
+
+  .pied__bouton svg {
+    flex: none;
+    width: 15px;
+    height: 15px;
   }
 
   @media (max-width: 899px) {
