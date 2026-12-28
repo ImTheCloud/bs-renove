@@ -24,7 +24,7 @@ const annee = 2026;
 const rubalise = [textes.actions.gratuit, 'BS Renove', textes.entete.tagline, pied.zone];
 
 /** Le concepteur du site (crédit en bas de page). */
-const CONCEPTEUR = { nom: 'Claudiu Popadiuc', site: 'https://claudiudev.be', adresse: 'www.claudiudev.be' };
+const CONCEPTEUR = { nom: 'Claudiu Popadiuc', email: 'info@claudiudev.be', site: 'https://claudiudev.be', adresse: 'www.claudiudev.be' };
 ---
 
 <footer class="pied">
@@ -97,7 +97,7 @@ const CONCEPTEUR = { nom: 'Claudiu Popadiuc', site: 'https://claudiudev.be', adr
     <div class="pied__credit">
       <p class="pied__auteur">
         <svg viewBox="5 9 32.56 30" fill="currentColor" aria-hidden="true"><path d="M25.619 37.908 A15 15 0 1 1 25.619 10.092 A2.4 2.4 0 0 1 23.821 14.543 A10.2 10.2 0 1 0 23.821 33.457 A2.4 2.4 0 0 1 25.619 37.908 Z" /><path d="M20.54 30.6 A3.7 3.7 0 0 1 19.411 23.376 A1.184 1.184 0 0 0 20.223 22.407 A5.92 5.92 0 0 1 31.584 20.994 A1.184 1.184 0 0 0 32.775 21.733 A4.44 4.44 0 1 1 33.12 30.6 Z" /></svg>
-        <span>{pied.credit} <strong>{CONCEPTEUR.nom}</strong><br />{pied.creditQuestion}</span>
+        <span>{pied.credit} <strong>{CONCEPTEUR.nom}</strong><br />{pied.creditQuestion} <a href={`mailto:${CONCEPTEUR.email}?subject=${encodeURIComponent(pied.creditSujet)}`}>{CONCEPTEUR.email}</a></span>
       </p>
       <a href={CONCEPTEUR.site} class="pied__bouton">
         {CONCEPTEUR.adresse}
@@ -301,6 +301,19 @@ const CONCEPTEUR = { nom: 'Claudiu Popadiuc', site: 'https://claudiudev.be', adr
   .pied__auteur strong {
     font-weight: 700;
     color: var(--color-ink);
+  }
+
+  .pied__auteur a {
+    color: var(--color-ink);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    white-space: nowrap;
+  }
+
+  .pied__auteur a:hover {
+    color: var(--color-accent);
   }
 
   .pied__bouton {
